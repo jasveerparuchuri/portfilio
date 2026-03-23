@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasveer Paruchuri | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Jasveer Paruchuri - Software Engineer specializing in Java, Spring Boot, and Microservices.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">JP<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education & Training</a></li>
+                <li><a href="#contact" class="nav-btn">Let's Talk</a></li>
+                <li><button id="theme-toggle" class="theme-btn hover-lift" aria-label="Toggle Theme"><i
+                            class="fa-solid fa-sun" id="theme-icon"></i></button></li>
+            </ul>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-text fade-in-up">
+                    <p class="greeting">Hi, I'm</p>
+                    <h1 class="name">Jasveer<br><span class="highlight">Paruchuri</span></h1>
+                    <h2 class="role"><span class="hero-typing-text"></span><span class="cursor">|</span></h2>
+                    <p class="bio">
+                        Passionate about building scalable backend systems, microservices, and robust RESTful APIs using
+                        Java and Spring Boot.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="../jasveerGen1.pdf" download="jasveerGen1.pdf" class="btn btn-outline"><i
+                                class="fa-solid fa-download"></i> Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up delay-1">
+                    <div class="glass-card profile-card">
+                        <div class="profile-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-number">2+</span>
+                                <span class="stat-label">Major Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">5★</span>
+                                <span class="stat-label">HackerRank Java</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding section-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-image-wrapper fade-in-up delay-1">
+                        <img src="img.jpg" alt="Jasveer Paruchuri" class="about-img">
+                        <div class="about-img-backdrop"></div>
+                    </div>
+
+                    <div class="about-content glass-panel fade-in-up">
+                        <p>Hello! I'm Jasveer Paruchuri, an aspiring Software Engineer and current computer science
+                            student at Lovely Professional University. I focus on backend development, specializing in
+                            the Java ecosystem (Spring Boot, Hibernate) and Microservices architecture.</p>
+                        <p>Beyond writing clean, optimized code, I am deeply driven by a passion for solving complex
+                            problems and building scalable, secure applications. Through my academic projects and
+                            continuous practice on platforms like HackerRank, I constantly strive to adopt industry best
+                            practices.</p>
+                        <p>When I'm not coding, I enjoy exploring new system architectures, refining my problem-solving
+                            skills with data structures, and seeking collaborative opportunities to build impactful
+                            software solutions.</p>
+
+                        <div class="about-actions" style="margin-top: 1.5rem; margin-bottom: 2rem;">
+                            <a href="../jasveerGen1.pdf" download="Jasveer_Paruchuri_CV.pdf" class="btn btn-primary"><i
+                                    class="fa-solid fa-file-pdf"></i> Download Resume (CV)</a>
+                        </div>
+                        <div class="contact-info-grid">
+                            <a href="mailto:jasveerparuchuri6@gmail.com" class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>jasveerparuchuri6@gmail.com</span>
+                            </a>
+                            <a href="tel:+917337706714" class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>+91 73377 06714</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/jasveer-paruchuri/" target="_blank" class="info-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/jasveerparuchuri" target="_blank" class="info-item">
+                                <i class="fa-brands fa-github"></i>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding section-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel hover-lift">
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Languages</h3>
+                        <ul class="skill-list">
+                            <li>Java</li>
+                            <li>SQL</li>
+                            <li>C (Fundamentals)</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card glass-panel hover-lift delay-1">
+                        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Frameworks & Tech</h3>
+                        <ul class="skill-list">
+                            <li>Spring Boot</li>
+                            <li>JDBC</li>
+                            <li>JPA / Hibernate</li>
+                            <li>Servlets</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card glass-panel hover-lift delay-2">
+                        <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3>Foundations</h3>
+                        <ul class="skill-list">
+                            <li>Data Structures & Algorithms</li>
+                            <li>DBMS & Normalization</li>
+                            <li>Design Patterns</li>
+                            <li>OS & Networking</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card glass-panel hover-lift delay-3">
+                        <div class="skill-icon"><i class="fa-solid fa-users"></i></div>
+                        <h3>Soft Skills</h3>
+                        <ul class="skill-list">
+                            <li>Leadership & Collaborative</li>
+                            <li>Problem Solving</li>
+                            <li>Adaptability</li>
+                            <li>Project Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding section-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="project-timeline">
+                    <!-- Project 1 -->
+                    <div class="project-item">
+                        <div class="project-content glass-panel">
+                            <div class="project-header">
+                                <h3 class="project-title">Quiz Service (Microservices)</h3>
+                                <span class="project-date">Oct 2025</span>
+                            </div>
+                            <div class="tech-stack">
+                                <span class="badge">Java</span>
+                                <span class="badge">Spring Boot</span>
+                                <span class="badge">JPA</span>
+                                <span class="badge">PostgreSQL</span>
+                                <span class="badge">Eureka</span>
+                                <span class="badge">JWT</span>
+                            </div>
+                            <ul class="project-details">
+                                <li>Designed a microservices-based Quiz Application with separate Quiz, Question, and
+                                    Result services, enabling independent deployment and scalability.</li>
+                                <li>Implemented Netflix Eureka Service Discovery with OpenFeign for dynamic service
+                                    registration and seamless inter-service communication.</li>
+                                <li>Built and optimized 20+ RESTful APIs reducing response latency by 30%.</li>
+                                <li>Integrated Spring Security with JWT-based authentication and role-based
+                                    authorization, securing all endpoints.</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/jasveerparuchuri/Quiz-Application.git" target="_blank"
+                                    class="btn btn-outline"><i class="fa-brands fa-github"></i> View Source</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-item">
+                        <div class="project-content glass-panel">
+                            <div class="project-header">
+                                <h3 class="project-title">Digital Library Application</h3>
+                                <span class="project-date">Jun 2025</span>
+                            </div>
+                            <div class="tech-stack">
+                                <span class="badge">Java</span>
+                                <span class="badge">Spring Boot</span>
+                                <span class="badge">JPA</span>
+                                <span class="badge">PostgreSQL</span>
+                            </div>
+                            <ul class="project-details">
+                                <li>Engineered a Digital Library Management System managing 500+ books and 200+ users.
+                                </li>
+                                <li>Integrated JWT-based authentication and role-based authorization with clear
+                                    separation of admin and user-level privileges.</li>
+                                <li>Developed 15+ RESTful APIs for core library operations including book issuance,
+                                    returns, and user registration.</li>
+                                <li>Leveraged DTO Entity mapping, pagination, and custom JPA queries to improve data
+                                    transfer efficiency by 40%.</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/jasveerparuchuri/Digital-Library.git" target="_blank"
+                                    class="btn btn-outline"><i class="fa-brands fa-github"></i> View Source</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Training Section -->
+        <section id="education" class="education section-padding section-hidden">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Education & Achievements</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                        <div class="glass-panel item-card hover-lift">
+                            <h4>Lovely Professional University</h4>
+                            <h5>B.Tech - Computer Science and Engineering</h5>
+                            <p class="location-date"><span>Jalandhar, Punjab</span> | <span>Aug 23 - Present</span></p>
+                        </div>
+                        <div class="glass-panel item-card hover-lift">
+                            <h4>Narayana PU College</h4>
+                            <h5>Intermediate (79%)</h5>
+                            <p class="location-date"><span>Bengaluru, Karnataka</span> | <span>Jun 22 - Mar 23</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="edu-column">
+                        <h3 class="column-title"><i class="fa-solid fa-award"></i> Training & Certs</h3>
+                        <div class="glass-panel item-card hover-lift">
+                            <h4>CodeQuery: Fundamentals of Data Structures</h4>
+                            <h5>Lovely Professional University (CPE)</h5>
+                            <p class="location-date"><span>Jun 25 - Jul 25</span></p>
+                            <p class="small-desc">Gained hands-on experience with Arrays, Linked Lists, Stacks, Queues,
+                                Trees, and Graphs. Secured Grade 'O' (Outstanding).</p>
+                        </div>
+
+                        <div class="certifications-inline">
+                            <a href="https://www.hackerrank.com/certificates/14da74628828" target="_blank"
+                                class="cert-badge"><i class="fa-solid fa-link"></i> SQL (HackerRank)</a>
+                            <a href="https://www.hackerrank.com/certificates/3da50ab5b240" target="_blank"
+                                class="cert-badge"><i class="fa-solid fa-link"></i> Java (HackerRank)</a>
+                            <a href="https://lpucolab438.examly.io/certificates" target="_blank" class="cert-badge"><i
+                                    class="fa-solid fa-link"></i> C Language (Neo Colab)</a>
+                            <a href="https://www.freecodecamp.org/certification/fcc0da7842c-85db-42a5-8c3e-fdc0cd3ee55f/responsive-web-design"
+                                target="_blank" class="cert-badge"><i class="fa-solid fa-link"></i> Responsive Web
+                                Design (freeCodeCamp)</a>
+                        </div>
+
+                        <div class="achievements-card glass-panel mt-3">
+                            <h4><i class="fa-solid fa-star text-warning"></i> Key Achievements</h4>
+                            <ul class="achievement-list">
+                                <li><strong>5-Star rating</strong> in Java on HackerRank</li>
+                                <li><strong>'O' Grade</strong> in professional training on Fundamentals of Data
+                                    Structures</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer / Contact -->
+        <section id="contact" class="footer section-padding">
+            <div class="container center-text">
+                <h2 class="footer-title">Ready to collaborate?</h2>
+                <p class="footer-desc" style="min-height: 30px;"><span class="typing-text"
+                        data-text="I'm currently looking for new opportunities. My inbox is always open!"></span><span
+                        class="cursor">|</span></p>
+
+                <form id="contactForm" class="contact-form glass-panel hover-lift">
+                    <div class="input-group">
+                        <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <textarea id="message" class="form-control" placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary btn-large form-submit-btn">Send Message <i
+                            class="fa-solid fa-paper-plane" style="margin-left: 5px;"></i></button>
+                    <div id="form-msg" class="form-status" style="display: none;"></div>
+                </form>
+
+                <div class="social-links mt-4" style="margin-top: 4rem;">
+                    <a href="https://github.com/jasveerparuchuri" target="_blank" aria-label="GitHub"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/jasveer-paruchuri/" target="_blank" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:jasveerparuchuri6@gmail.com" aria-label="Email"><i
+                            class="fa-solid fa-envelope"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Jasveer Paruchuri. Designed & Built with ❤️</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
